@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/usr/bin/php8.4",
+            "args": [
+                "/home/gustavo/Documents/8 - Semestre/DesenvMobile2/2-Bimestre/ProjetoGemini/Oraculo/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
