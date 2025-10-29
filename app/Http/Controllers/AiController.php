@@ -22,10 +22,11 @@ final class AiController extends Controller
     )]
     #[RequestBody(
         request: "Arquivo do áudio",
+        required:  true,
     )]
     #[Response(
-        description: "Resposta do Gemini com áudio",
-        response: 200
+        response: 200,
+        description: "Resposta do Gemini com áudio"
     )]
     public function ai(Request $request): JsonResponse
     {

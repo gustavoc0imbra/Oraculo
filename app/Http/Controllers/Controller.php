@@ -7,8 +7,8 @@ use OpenApi\Attributes\Info;
 use OpenApi\Attributes\License;
 
 #[Info(version: '1.0.0',
-        title: "Oraculo API",
-        description: "API que integra ao Gemini",
+    description: "API que integra ao Gemini",
+    title: "Oraculo API",
 )]
 #[Contact(
     name: "Gustavo Coimbra"

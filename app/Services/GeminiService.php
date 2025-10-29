@@ -20,7 +20,9 @@ final class GeminiService
     public function uploadFile(File $audio):bool
     {
         try {
-            $result = Http::withToken($this->apiKey)
+            $result = Http::withHeaders([
+                'x-goog-api-key' => $this->apiKey
+            ])
             ->post();
 
             return true;
@@ -33,8 +35,9 @@ final class GeminiService
     {
         try {
             $response = Http::withHeaders([
-                'x-goog'
-            ]);
+                'x-goog-api-key' => $this->apiKey,
+            ])
+            ->post();
         }catch (\Throwable $throwable) {
 
         }

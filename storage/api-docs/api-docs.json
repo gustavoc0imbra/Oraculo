@@ -17,7 +17,9 @@
             "post": {
                 "description": "Enpoint que recebe o áudio enviado em formato mp3/m4a e envia ao Gemini para responder o áudio.",
                 "operationId": "714ecc25804a3fcc5de9aa816237ab6c",
-                "requestBody": {},
+                "requestBody": {
+                    "required": true
+                },
                 "responses": {
                     "200": {
                         "description": "Resposta do Gemini com áudio"
