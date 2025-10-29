@@ -1,0 +1,29 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Oraculo API",
+        "description": "API que integra ao Gemini",
+        "contact": {
+            "name": "Gustavo Coimbra"
+        },
+        "license": {
+            "name": "Apache 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
+        },
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/ai": {
+            "post": {
+                "description": "Enpoint que recebe o áudio enviado em formato mp3/m4a e envia ao Gemini para responder o áudio.",
+                "operationId": "714ecc25804a3fcc5de9aa816237ab6c",
+                "requestBody": {},
+                "responses": {
+                    "200": {
+                        "description": "Resposta do Gemini com áudio"
+                    }
+                }
+            }
+        }
+    }
+}
